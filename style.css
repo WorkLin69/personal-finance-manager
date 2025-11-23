@@ -23,6 +23,7 @@ h1, h2 {
     margin: 5px;
           display: flex;
     flex-direction: column;
+    width: 400px;
     
 }
 
