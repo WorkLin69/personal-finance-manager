@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
     <title>Финансовый менеджер</title>
 </head>
 <body>
@@ -12,13 +13,13 @@
 
     <div class="form">
         <input type="date" id="date">
-        <input type="number" id="amount" placeholder="Сумма">
+        <input type="number" id="amount" placeholder="Сумма (если расход то - перед суммой)">
         <input type="text" id="category" placeholder="Категория">
         <input type="text" id="description" placeholder="Описание">
         <button id="addBtn">Добавить операцию</button>
     </div>
 
-    <h2>Баланс: <span id="balance">0</span> грн</h2>
+    <h2>Баланс: <span id="balance">0</span> руб</h2>
 
     <div class="search">
         <input type="text" id="searchCategory" placeholder="Поиск по категории">
